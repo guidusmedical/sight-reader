@@ -1,0 +1,17 @@
+field,planted,reread,planted_errors_found
+body_part,any wrong code,0.0100,0.9167
+body_part,any wrong code,0.0200,0.9900
+body_part,any wrong code,0.0500,0.9967
+body_part,any wrong code,0.1000,0.9967
+body_part,a code often mixed up with it,0.0100,0.8733
+body_part,a code often mixed up with it,0.0200,0.9867
+body_part,a code often mixed up with it,0.0500,0.9917
+body_part,a code often mixed up with it,0.1000,0.9917
+diagnosis,any wrong code,0.0100,0.9050
+diagnosis,any wrong code,0.0200,0.9917
+diagnosis,any wrong code,0.0500,0.9983
+diagnosis,any wrong code,0.1000,0.9983
+diagnosis,a code often mixed up with it,0.0100,0.8917
+diagnosis,a code often mixed up with it,0.0200,0.9883
+diagnosis,a code often mixed up with it,0.0500,0.9933
+diagnosis,a code often mixed up with it,0.1000,0.9933

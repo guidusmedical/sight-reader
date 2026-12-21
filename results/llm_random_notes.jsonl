@@ -1,0 +1,96 @@
+{"case_num": "170762675", "body_part": "Hand", "diagnosis": "Dermat Or Conj", "body_part_quote": "HANDS", "diagnosis_quote": "DERMATITIS", "quotes_found": false, "seconds": 3.39}
+{"case_num": "170527017", "body_part": "Knee", "diagnosis": "Strain, Sprain", "body_part_quote": "KNEE", "diagnosis_quote": "SPR", "quotes_found": true, "seconds": 3.39}
+{"case_num": "170605793", "body_part": "Hand", "diagnosis": "Dermat Or Conj", "body_part_quote": "hands", "diagnosis_quote": "CONTACT DERMATITIS", "quotes_found": true, "seconds": 3.39}
+{"case_num": "171110647", "body_part": "Foot", "diagnosis": "Fracture", "body_part_quote": "FOOT", "diagnosis_quote": "FX", "quotes_found": true, "seconds": 3.39}
+{"case_num": "180227337", "body_part": "Ankle", "diagnosis": "Fracture", "body_part_quote": "ANKLE", "diagnosis_quote": "FX", "quotes_found": true, "seconds": 3.39}
+{"case_num": "171212084", "body_part": "Upper Arm", "diagnosis": "Fracture", "body_part_quote": "L UPPER ARM", "diagnosis_quote": "L HUMERUS FX", "quotes_found": true, "seconds": 3.39}
+{"case_num": "170318213", "body_part": "Elbow", "diagnosis": "Avulsion", "body_part_quote": "L ELBOW", "diagnosis_quote": "SKIN TEAR", "quotes_found": true, "seconds": 3.39}
+{"case_num": "180123376", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HIT HEAD", "diagnosis_quote": "CLOSED HEAD INJURY", "quotes_found": true, "seconds": 3.39}
+{"case_num": "170671262", "body_part": "Upper Leg", "diagnosis": "Puncture", "body_part_quote": "thigh", "diagnosis_quote": "PUNCTURE RIGHT THIGH", "quotes_found": true, "seconds": 3.44}
+{"case_num": "170827820", "body_part": "Finger", "diagnosis": "Avulsion", "body_part_quote": "FINGER", "diagnosis_quote": "AVULSION", "quotes_found": true, "seconds": 3.44}
+{"case_num": "170961610", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "Chest", "diagnosis_quote": "Chest pain", "quotes_found": true, "seconds": 3.44}
+{"case_num": "170842369", "body_part": "Wrist", "diagnosis": "Fracture", "body_part_quote": "R. (Right) Colles", "diagnosis_quote": "COLLES FX", "quotes_found": false, "seconds": 3.44}
+{"case_num": "170833424", "body_part": "Internal", "diagnosis": "Ingested Object", "body_part_quote": "swallowed", "diagnosis_quote": "SWALLOWED FOREIGN BODY", "quotes_found": true, "seconds": 3.44}
+{"case_num": "171054207", "body_part": "Foot", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "foot", "diagnosis_quote": "CONTUSION FOOT", "quotes_found": true, "seconds": 3.44}
+{"case_num": "171251966", "body_part": "Face", "diagnosis": "Laceration", "body_part_quote": "chin", "diagnosis_quote": "Laceration", "quotes_found": true, "seconds": 3.44}
+{"case_num": "170139844", "body_part": "Knee", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "RIGHT KNEE", "diagnosis_quote": "CONTUSION", "quotes_found": true, "seconds": 3.44}
+{"case_num": "180100480", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "STRAINED ANKLE", "quotes_found": true, "seconds": 3.49}
+{"case_num": "171101312", "body_part": "Neck", "diagnosis": "Strain, Sprain", "body_part_quote": "Neck", "diagnosis_quote": "STRAIN NECK", "quotes_found": true, "seconds": 3.49}
+{"case_num": "170529244", "body_part": "Lower Leg", "diagnosis": "Strain, Sprain", "body_part_quote": "calf", "diagnosis_quote": "STR", "quotes_found": true, "seconds": 3.49}
+{"case_num": "170439245", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "Head", "diagnosis_quote": "DX HEAD INJURY", "quotes_found": true, "seconds": 3.49}
+{"case_num": "171104867", "body_part": "Toe", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "toe", "diagnosis_quote": "ABRASION", "quotes_found": true, "seconds": 3.49}
+{"case_num": "171203740", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "ANKLE SPRAIN", "quotes_found": true, "seconds": 3.49}
+{"case_num": "171216318", "body_part": "Toe", "diagnosis": "Other Or Not Stated", "body_part_quote": "TOE", "diagnosis_quote": "RIGHT GREAT TOE PAIN", "quotes_found": true, "seconds": 3.49}
+{"case_num": "180244036", "body_part": "Face", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "FOREHEAD", "diagnosis_quote": "CONTUSION", "quotes_found": true, "seconds": 3.49}
+{"case_num": "170407644", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "UPPER BACK", "diagnosis_quote": "UPPER BACK PAIN", "quotes_found": true, "seconds": 3.15}
+{"case_num": "171001759", "body_part": "Toe", "diagnosis": "Laceration", "body_part_quote": "FOOT", "diagnosis_quote": "TOE", "quotes_found": false, "seconds": 3.15}
+{"case_num": "170930100", "body_part": "Face", "diagnosis": "Laceration", "body_part_quote": "FOREHEAD", "diagnosis_quote": "LACERATION", "quotes_found": true, "seconds": 3.15}
+{"case_num": "171021597", "body_part": "Head", "diagnosis": "Concussion", "body_part_quote": "Head", "diagnosis_quote": "CONCUSSION", "quotes_found": true, "seconds": 3.15}
+{"case_num": "170949576", "body_part": "Lower Trunk", "diagnosis": "Fracture", "body_part_quote": "Lower Trunk", "diagnosis_quote": "HIP FX", "quotes_found": false, "seconds": 3.15}
+{"case_num": "170214042", "body_part": "Hand", "diagnosis": "Burns, Scald", "body_part_quote": "LT HAND", "diagnosis_quote": "DX 2NDDEG BURN HAND", "quotes_found": true, "seconds": 3.15}
+{"case_num": "170365962", "body_part": "Finger", "diagnosis": "Fracture", "body_part_quote": "FINGER", "diagnosis_quote": "OPEN FX FINGER", "quotes_found": true, "seconds": 3.15}
+{"case_num": "170432962", "body_part": "Finger", "diagnosis": "Strain, Sprain", "body_part_quote": "FINGER", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.15}
+{"case_num": "170763097", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HURT HEAD", "diagnosis_quote": "CLOSED HEAD INJURY", "quotes_found": true, "seconds": 3.27}
+{"case_num": "171061520", "body_part": "Knee", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "KNEE", "diagnosis_quote": "KNEE CONTUSION", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170918671", "body_part": "Face", "diagnosis": "Laceration", "body_part_quote": "CHIN", "diagnosis_quote": "LAC.CHIN", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170803876", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "STRAINED", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170343929", "body_part": "Head", "diagnosis": "Laceration", "body_part_quote": "FOREHEAD", "diagnosis_quote": "FOREHEAD LACERATION", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170414508", "body_part": "Foot", "diagnosis": "Strain, Sprain", "body_part_quote": "LEFT FOOT", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170656977", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "Head", "diagnosis_quote": "CLOSED HEAD INJURY", "quotes_found": true, "seconds": 3.27}
+{"case_num": "170762298", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "BACK PAIN", "diagnosis_quote": "BACK PAIN", "quotes_found": true, "seconds": 3.27}
+{"case_num": "171162213", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "back of head", "diagnosis_quote": "HEAD INJURY", "quotes_found": true, "seconds": 3.34}
+{"case_num": "170347397", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HEAD", "diagnosis_quote": "ACUTE HEAD INJURY", "quotes_found": true, "seconds": 3.34}
+{"case_num": "171014430", "body_part": "Head", "diagnosis": "Laceration", "body_part_quote": "HITTING HEAD", "diagnosis_quote": "LAC", "quotes_found": true, "seconds": 3.34}
+{"case_num": "170202036", "body_part": "Lower Trunk", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "HIP", "diagnosis_quote": "CONTUSED HIP", "quotes_found": true, "seconds": 3.34}
+{"case_num": "171202039", "body_part": "Ear", "diagnosis": "Other Or Not Stated", "body_part_quote": "Ears", "diagnosis_quote": "OTITIS EXTERNA OF BOTH EARS", "quotes_found": true, "seconds": 3.34}
+{"case_num": "170709272", "body_part": "Foot", "diagnosis": "Burns, Thermal", "body_part_quote": "FOOT", "diagnosis_quote": "FOOT BURN", "quotes_found": true, "seconds": 3.34}
+{"case_num": "171164943", "body_part": "Ear", "diagnosis": "Laceration", "body_part_quote": "EAR", "diagnosis_quote": "LAC EAR", "quotes_found": true, "seconds": 3.34}
+{"case_num": "170722935", "body_part": "Toe", "diagnosis": "Other Or Not Stated", "body_part_quote": "TOE", "diagnosis_quote": "TOE PAIN", "quotes_found": true, "seconds": 3.34}
+{"case_num": "171146496", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "BACK", "diagnosis_quote": "Other Or Not Stated", "quotes_found": false, "seconds": 3.87}
+{"case_num": "171139267", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "SPRAINING IT", "quotes_found": true, "seconds": 3.87}
+{"case_num": "170201354", "body_part": "N.S./Unk", "diagnosis": "Other Or Not Stated", "body_part_quote": "FELL FLOOR", "diagnosis_quote": "INJ/BP NS", "quotes_found": true, "seconds": 3.87}
+{"case_num": "171029786", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "back", "diagnosis_quote": "BACK PAIN", "quotes_found": true, "seconds": 3.87}
+{"case_num": "170427256", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "CHEST", "diagnosis_quote": "CHEAT PAIN,MUSCULOSKELETAL", "quotes_found": true, "seconds": 3.87}
+{"case_num": "170725208", "body_part": "Neck", "diagnosis": "Other Or Not Stated", "body_part_quote": "Neck", "diagnosis_quote": "Other Or Not Stated", "quotes_found": false, "seconds": 3.87}
+{"case_num": "170511848", "body_part": "Finger", "diagnosis": "Laceration", "body_part_quote": "THUMB", "diagnosis_quote": "LAC", "quotes_found": true, "seconds": 3.87}
+{"case_num": "171132996", "body_part": "Knee", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "Knee", "diagnosis_quote": "KNEE CONTUSION", "quotes_found": true, "seconds": 3.87}
+{"case_num": "170663802", "body_part": "Wrist", "diagnosis": "Fracture", "body_part_quote": "R WRIST", "diagnosis_quote": "BUCKLE FX", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170842852", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170351778", "body_part": "Finger", "diagnosis": "Strain, Sprain", "body_part_quote": "4th and 5th digit", "diagnosis_quote": "SpRAIN, LEFT", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170454162", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "SPRAIN L ANKLE", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170429274", "body_part": "Lower Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "HIP PAIN", "diagnosis_quote": "FELL FLOOR", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170607718", "body_part": "Knee", "diagnosis": "Strain, Sprain", "body_part_quote": "KNEE", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170315189", "body_part": "Upper Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "CHEST", "diagnosis_quote": "CHEST PAIN", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170454769", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANK", "diagnosis_quote": "SPRAIN ANK", "quotes_found": true, "seconds": 3.7}
+{"case_num": "170428756", "body_part": "Head", "diagnosis": "Laceration", "body_part_quote": "back of her head", "diagnosis_quote": "HEAD LAC", "quotes_found": true, "seconds": 3.81}
+{"case_num": "171222491", "body_part": "Mouth", "diagnosis": "Laceration", "body_part_quote": "LOWER LIP", "diagnosis_quote": "LAC", "quotes_found": true, "seconds": 3.81}
+{"case_num": "170503844", "body_part": "Head", "diagnosis": "Concussion", "body_part_quote": "Head", "diagnosis_quote": "Concussion", "quotes_found": false, "seconds": 3.81}
+{"case_num": "171074701", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.81}
+{"case_num": "171162142", "body_part": "Ear", "diagnosis": "Puncture", "body_part_quote": "EARLOBE", "diagnosis_quote": "PUNCTURE WOUND", "quotes_found": true, "seconds": 3.81}
+{"case_num": "170616598", "body_part": "Head", "diagnosis": "Other Or Not Stated", "body_part_quote": "Head", "diagnosis_quote": "WOUND INFECTED", "quotes_found": true, "seconds": 3.81}
+{"case_num": "170428375", "body_part": "Knee", "diagnosis": "Strain, Sprain", "body_part_quote": "KNEE", "diagnosis_quote": "STRAINED KNEE", "quotes_found": true, "seconds": 3.81}
+{"case_num": "170703045", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HEAD", "diagnosis_quote": "MINOR HEAD INJURY", "quotes_found": true, "seconds": 3.81}
+{"case_num": "170427828", "body_part": "Upper Leg", "diagnosis": "Contusion Or Abrasion", "body_part_quote": "right thigh", "diagnosis_quote": "CONTUSION THIGH", "quotes_found": true, "seconds": 3.31}
+{"case_num": "170856450", "body_part": "Upper Leg", "diagnosis": "Strain, Sprain", "body_part_quote": "UPPER LEG", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.31}
+{"case_num": "171155525", "body_part": "Face", "diagnosis": "Laceration", "body_part_quote": "LAC FACE", "diagnosis_quote": "LAC FACE", "quotes_found": true, "seconds": 3.31}
+{"case_num": "171045066", "body_part": "Lower Arm", "diagnosis": "Other Or Not Stated", "body_part_quote": "rt arm", "diagnosis_quote": "PAIN OF RT ARM", "quotes_found": true, "seconds": 3.31}
+{"case_num": "170711521", "body_part": "Head", "diagnosis": "Concussion", "body_part_quote": "Head", "diagnosis_quote": "CONCUSSION", "quotes_found": true, "seconds": 3.31}
+{"case_num": "170904636", "body_part": "Lower Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "LOW BACK", "diagnosis_quote": "PX", "quotes_found": true, "seconds": 3.31}
+{"case_num": "170524081", "body_part": "Finger", "diagnosis": "Strain, Sprain", "body_part_quote": "FINGER", "diagnosis_quote": "SPRAIN/CONTS", "quotes_found": true, "seconds": 3.31}
+{"case_num": "170401604", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "Head", "diagnosis_quote": "CHI", "quotes_found": false, "seconds": 3.31}
+{"case_num": "170161642", "body_part": "Upper Trunk", "diagnosis": "Fracture", "body_part_quote": "L SD", "diagnosis_quote": "CLSD FX MULT RIBS L SD", "quotes_found": true, "seconds": 3.83}
+{"case_num": "170353276", "body_part": "Shoulder", "diagnosis": "Strain, Sprain", "body_part_quote": "R SHOULD", "diagnosis_quote": "STR", "quotes_found": true, "seconds": 3.83}
+{"case_num": "170350617", "body_part": "Foot", "diagnosis": "Fracture", "body_part_quote": "METATARSAL BONE FX", "diagnosis_quote": "FX", "quotes_found": true, "seconds": 3.83}
+{"case_num": "171249832", "body_part": "Shoulder", "diagnosis": "Strain, Sprain", "body_part_quote": "LT SHOULDER", "diagnosis_quote": "PULLED MUSCLE LT SHOULDER", "quotes_found": true, "seconds": 3.83}
+{"case_num": "171029050", "body_part": "Finger", "diagnosis": "Strain, Sprain", "body_part_quote": "THUMB", "diagnosis_quote": "SPRAIN", "quotes_found": true, "seconds": 3.83}
+{"case_num": "170947524", "body_part": "Face", "diagnosis": "Hemorrhage", "body_part_quote": "NOSE", "diagnosis_quote": "nosebleed", "quotes_found": false, "seconds": 3.83}
+{"case_num": "171109028", "body_part": "Lower Leg", "diagnosis": "Laceration", "body_part_quote": "RT LOW LEG", "diagnosis_quote": "LACERATION", "quotes_found": true, "seconds": 3.83}
+{"case_num": "171064278", "body_part": "Shoulder", "diagnosis": "Strain, Sprain", "body_part_quote": "SHOULDER", "diagnosis_quote": "SHOULDER SPRAIN", "quotes_found": true, "seconds": 3.83}
+{"case_num": "170451522", "body_part": "Lower Trunk", "diagnosis": "Other Or Not Stated", "body_part_quote": "abdominal", "diagnosis_quote": "LWBS", "quotes_found": true, "seconds": 3.06}
+{"case_num": "180105461", "body_part": "Ankle", "diagnosis": "Strain, Sprain", "body_part_quote": "ANKLE", "diagnosis_quote": "SPRAIN OF RIGHT ANKLE", "quotes_found": false, "seconds": 3.06}
+{"case_num": "170351332", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HEAD", "diagnosis_quote": "MINOR CLOSED HEAD INJURY", "quotes_found": true, "seconds": 3.06}
+{"case_num": "171120192", "body_part": "Finger", "diagnosis": "Fracture", "body_part_quote": "FINGER", "diagnosis_quote": "FX", "quotes_found": true, "seconds": 3.06}
+{"case_num": "170443357", "body_part": "Knee", "diagnosis": "Dislocation", "body_part_quote": "LEFT KNEE", "diagnosis_quote": "DERANGMENT", "quotes_found": true, "seconds": 3.06}
+{"case_num": "171232697", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "Head", "diagnosis_quote": "INTER ORGAN INJURY", "quotes_found": false, "seconds": 3.06}
+{"case_num": "170430232", "body_part": "Head", "diagnosis": "Inter Organ Injury", "body_part_quote": "HEAD", "diagnosis_quote": "CLOSED HEAD INJURY", "quotes_found": true, "seconds": 3.06}
+{"case_num": "171223887", "body_part": "Lower Leg", "diagnosis": "Laceration", "body_part_quote": "left lower leg", "diagnosis_quote": "Laceration to left lower leg", "quotes_found": true, "seconds": 3.06}

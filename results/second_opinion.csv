@@ -1,0 +1,8 @@
+run,notes,fast_reader_right,language_model_right,quotes_found,agreed,right_when_agreed,fast_reader_right_when_not_agreed,median_seconds
+full,320,0.4875,0.5219,0.7812,0.3937,0.6508,0.3814,4.3100
+no_examples,96,0.5625,0.6042,0.6979,0.3229,0.8065,0.4462,2.1150
+no_shortlist,96,0.5625,0.4375,0.7396,0.2604,0.8400,0.4648,5.0250
+random_notes,96,0.9688,0.9896,0.8854,0.8750,1.0000,0.7500,3.4150
+"full, shared notes",96,0.5625,0.6042,0.7812,0.3958,0.7632,0.4310,4.2000
+"no_examples, shared notes",96,0.5625,0.6042,0.6979,0.3229,0.8065,0.4462,2.1150
+"no_shortlist, shared notes",96,0.5625,0.4375,0.7396,0.2604,0.8400,0.4648,5.0250

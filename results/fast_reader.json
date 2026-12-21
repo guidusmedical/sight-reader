@@ -1,0 +1,43 @@
+{
+  "test_notes": 60000,
+  "fields": {
+    "body_part": {
+      "codes": 26,
+      "baseline_accuracy": 0.9449333333333333,
+      "accuracy": 0.96915,
+      "accuracy_95ci": [
+        0.9677,
+        0.97055
+      ],
+      "temperature": 1.165640195143018,
+      "shortlist_cutoff": 0.0775482245711201,
+      "reread_cutoff": 0.7104465000267115,
+      "calibration_error_before": 0.009634886934022889,
+      "calibration_error_after": 0.0035145447195710144,
+      "shortlist_covers_coder": 0.9885,
+      "shortlist_average_length": 1.0797333333333334
+    },
+    "diagnosis": {
+      "codes": 30,
+      "baseline_accuracy": 0.9514833333333333,
+      "accuracy": 0.9763666666666667,
+      "accuracy_95ci": [
+        0.97515,
+        0.9775504166666666
+      ],
+      "temperature": 1.155291367493287,
+      "shortlist_cutoff": 0.09458484127362932,
+      "reread_cutoff": 0.32459343985485467,
+      "calibration_error_before": 0.008032806207948929,
+      "calibration_error_after": 0.0033186281683985626,
+      "shortlist_covers_coder": 0.9898,
+      "shortlist_average_length": 1.0503833333333332
+    }
+  },
+  "both_fields_accuracy": 0.95245,
+  "max_error": 0.02,
+  "confidence_limit": 0.768812670326588,
+  "accepted_share": 0.93695,
+  "error_when_accepted": 0.02054538662682104,
+  "accuracy_on_the_rest": 0.5511498810467883
+}
