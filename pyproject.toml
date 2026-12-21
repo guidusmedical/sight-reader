@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sight-reader"
+version = "0.1.0"
+description = "An AI sight reader for emergency room notes that knows when to ask a person"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas>=2.2", "pyarrow", "scipy", "scikit-learn", "torch>=2.4", "transformers>=4.44", "tokenizers", "safetensors", "onnx", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["sight_reader"]
+
+[tool.setuptools.package-data]
+sight_reader = ["model/*"]

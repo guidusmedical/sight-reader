@@ -1,0 +1,11 @@
+# Records, model weights and working files stay out of the repository
+data/*
+!data/README.md
+models/
+work/
+*.gguf
+*.pt
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
