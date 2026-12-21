@@ -1,0 +1,102 @@
+{
+ "labels": {
+  "body_part": [
+   "25 - 50% Body",
+   "All Of Body",
+   "Ankle",
+   "Ear",
+   "Elbow",
+   "Eyeball",
+   "Face",
+   "Finger",
+   "Foot",
+   "Hand",
+   "Head",
+   "Internal",
+   "Knee",
+   "Lower Arm",
+   "Lower Leg",
+   "Lower Trunk",
+   "Mouth",
+   "N.S./Unk",
+   "Neck",
+   "Pubic Region",
+   "Shoulder",
+   "Toe",
+   "Upper Arm",
+   "Upper Leg",
+   "Upper Trunk",
+   "Wrist"
+  ],
+  "diagnosis": [
+   "Amputation",
+   "Anoxia",
+   "Aspirated Object",
+   "Avulsion",
+   "Burns, Chemical",
+   "Burns, Elec",
+   "Burns, Not Spec",
+   "Burns, Radiation",
+   "Burns, Scald",
+   "Burns, Thermal",
+   "Concussion",
+   "Contusion Or Abrasion",
+   "Crushing",
+   "Dental Injury",
+   "Dermat Or Conj",
+   "Dislocation",
+   "Electric Shock",
+   "Foreign Body",
+   "Fracture",
+   "Hematoma",
+   "Hemorrhage",
+   "Ingested Object",
+   "Inter Organ Injury",
+   "Laceration",
+   "Nerve Damage",
+   "Other Or Not Stated",
+   "Poisoning",
+   "Puncture",
+   "Strain, Sprain",
+   "Submersion"
+  ]
+ },
+ "temperature": {
+  "body_part": 1.165640195143018,
+  "diagnosis": 1.155291367493287
+ },
+ "shortlist_cutoff": {
+  "body_part": 0.0775482245711201,
+  "diagnosis": 0.09458484127362932
+ },
+ "reread_cutoff": {
+  "body_part": 0.7104465000267115,
+  "diagnosis": 0.32459343985485467
+ },
+ "confidence_limit": 0.768812670326588,
+ "encoder": {
+  "_name_or_path": "sentence-transformers/all-MiniLM-L6-v2",
+  "architectures": [
+   "BertModel"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "classifier_dropout": null,
+  "gradient_checkpointing": false,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 384,
+  "initializer_range": 0.02,
+  "intermediate_size": 1536,
+  "layer_norm_eps": 1e-12,
+  "max_position_embeddings": 512,
+  "model_type": "bert",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 6,
+  "pad_token_id": 0,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.27.4",
+  "type_vocab_size": 2,
+  "use_cache": true,
+  "vocab_size": 30522
+ }
+}
