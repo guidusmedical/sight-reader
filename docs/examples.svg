@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 462" role="img" aria-label="Three made-up notes with the words the reader relied on shaded, its answers and the next step">
+<rect width="920" height="462" rx="12" fill="#f6f8fa"/>
+<text x="28.0" y="34.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Words it relied on for the</text>
+<rect x="192" y="19" width="78" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.3"/>
+<text x="231.0" y="34.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#1b1f24" text-anchor="middle">body part</text>
+<rect x="280" y="19" width="78" height="22" rx="4" fill="rgb(194,87,26)" fill-opacity="0.3"/>
+<text x="319.0" y="34.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#1b1f24" text-anchor="middle">diagnosis</text>
+<rect x="28" y="58.0" width="864" height="116" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="46.0" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="33.7">7YOM</text>
+<text x="88.2" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="33.7">FELL</text>
+<text x="130.3" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="25.3">OFF</text>
+<text x="164.0" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">MONKEY</text>
+<text x="223.0" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="33.7">BARS</text>
+<text x="265.2" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">AT</text>
+<text x="290.5" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="59.0">SCHOOL,</text>
+<text x="357.9" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">LANDED</text>
+<text x="416.9" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">ON</text>
+<rect x="439.2" y="78.0" width="56.6" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.45"/>
+<text x="442.2" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">ELBOW.</text>
+<text x="501.2" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">DX</text>
+<rect x="523.5" y="78.0" width="48.1" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.45"/>
+<text x="526.5" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">ELBOW</text>
+<rect x="574.1" y="78.0" width="73.4" height="22" rx="4" fill="rgb(194,87,26)" fill-opacity="0.45"/>
+<text x="577.1" y="94.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="67.4">FRACTURE</text>
+<text x="46.0" y="130.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Body part</text>
+<text x="128.0" y="130.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(31, 95, 168)" >Elbow, over 99% sure</text>
+<text x="46.0" y="154.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Diagnosis</text>
+<text x="128.0" y="154.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(194, 87, 26)" >Fracture, over 99% sure</text>
+<rect x="714" y="124.0" width="160" height="32" rx="16" fill="#1a6b34"/>
+<text x="794.0" y="145.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Coded</text>
+<rect x="28" y="190.0" width="864" height="116" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="46.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">72YOF</text>
+<text x="96.6" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="59.0">TRIPPED</text>
+<text x="164.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">ON</text>
+<text x="189.3" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="25.3">RUG</text>
+<text x="223.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="25.3">AND</text>
+<text x="256.8" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">LANDED</text>
+<text x="315.8" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">ON</text>
+<rect x="338.1" y="210.0" width="107.2" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.16"/>
+<text x="341.1" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="101.2">OUTSTRETCHED</text>
+<rect x="447.6" y="210.0" width="48.1" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.19"/>
+<text x="450.6" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">HAND,</text>
+<text x="501.2" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">WRIST</text>
+<rect x="548.8" y="210.0" width="73.4" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.21"/>
+<text x="551.8" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="67.4">SWOLLEN.</text>
+<text x="627.7" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">DX</text>
+<text x="653.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">DISTAL</text>
+<rect x="709.0" y="210.0" width="56.6" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.45"/>
+<text x="712.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">RADIUS</text>
+<rect x="768.0" y="210.0" width="73.4" height="22" rx="4" fill="rgb(194,87,26)" fill-opacity="0.33"/>
+<text x="771.0" y="226.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="67.4">FRACTURE</text>
+<text x="46.0" y="262.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Body part</text>
+<text x="128.0" y="262.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(31, 95, 168)" >Lower Arm, 74% sure</text>
+<text x="328.0" y="262.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >could also be Wrist</text>
+<text x="46.0" y="286.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Diagnosis</text>
+<text x="128.0" y="286.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(194, 87, 26)" >Fracture, over 99% sure</text>
+<rect x="714" y="256.0" width="160" height="32" rx="16" fill="#7a4d00"/>
+<text x="794.0" y="277.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Ask a person</text>
+<rect x="28" y="322.0" width="864" height="116" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="46.0" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">60YOM</text>
+<text x="96.6" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">MISSED</text>
+<text x="155.6" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="8.4">A</text>
+<text x="172.4" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="33.7">STEP</text>
+<text x="214.6" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="25.3">AND</text>
+<text x="248.3" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="59.0">TWISTED</text>
+<rect x="312.8" y="342.0" width="56.6" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.45"/>
+<text x="315.8" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="50.6">ANKLE.</text>
+<text x="374.8" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="16.9">DX</text>
+<rect x="397.1" y="342.0" width="48.1" height="22" rx="4" fill="rgb(31,95,168)" fill-opacity="0.45"/>
+<text x="400.1" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="42.1">ANKLE</text>
+<rect x="447.6" y="342.0" width="73.4" height="22" rx="4" fill="rgb(194,87,26)" fill-opacity="0.45"/>
+<text x="450.6" y="358.0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#1b1f24" textLength="67.4">FRACTURE</text>
+<text x="46.0" y="394.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Body part</text>
+<text x="128.0" y="394.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(31, 95, 168)" >Ankle, over 99% sure</text>
+<text x="46.0" y="418.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >Diagnosis</text>
+<text x="128.0" y="418.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="rgb(194, 87, 26)" >Fracture, over 99% sure</text>
+<text x="328.0" y="418.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#57606a" >on file as Laceration</text>
+<rect x="714" y="388.0" width="160" height="32" rx="16" fill="#a40e26"/>
+<text x="794.0" y="409.0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Reread the record</text>
+</svg>
