@@ -8,7 +8,7 @@
 
 Studies that use health records depend on someone turning free text into codes. I work on two of them, one with notes like these. This project asks how much of that reading a model can take on, how to tell when it should not, and whether it can catch the mistakes people make.
 
-It learned from 1.87 million public injury visits in NEISS, a national sample of US emergency rooms. Each has a short note and the body part and diagnosis a trained coder assigned.
+It learned from 300,000 public notes in NEISS, a national sample of US emergency rooms, drawn from 1.87 million injury visits. Each visit has a short note and the body part and diagnosis a trained coder assigned.
 
 | On 60,000 notes from a year it never trained on | |
 |---|---|
